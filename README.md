@@ -444,6 +444,7 @@ Many thanks to the ~100 contributors including [@corbpage](https://twitter.com/c
 * [Sidekik](https://sidekik.xyz) - Debug, test, and grok smart contracts with a visual UI that lets you interact with local or deployed EVM-based smart contracts. Easily monitor and browse local chain transactions, decode function calls, and prepare input payloads so you can test your code.
 * [GuardianUI](https://guardianui.com) - Provide users with a safer and more robust experience by testing and monitoring the functionality, performance, and security of your web3 frontend.
 * [Pessimistic Spotter](https://spotter.pessimistic.io/) - Protects your smart contracts from hacks. Spotter monitors blockchain activity and detects exploits before they happen. If the hack targets any of your contracts, Spotter will send an alert and trigger defensive measures.
+* [RektRadar](https://rektradar.io/) - Real-time Ethereum scam detector with mempool monitoring, deployer graph analysis, and factory-pattern detection. Catches honeypots, rug pulls and brand-jacked tokens before liquidity is added, surfaces 80+ on-chain flags per contract and clusters related scams by funder.
 * [Tatum Notifications](https://docs.tatum.io/docs/notifications) - Stay ahead with lightning-fast Web3 notifications, designed exclusively for all developers.
 
 ### Other Miscellaneous Tools
